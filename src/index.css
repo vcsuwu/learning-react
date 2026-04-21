@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: BebasNueue;
+  src: url("/public/BebasNeue-Regular.ttf")
+}
+
+@theme {
+  --font-display: "BebasNueue", sans-serif;
+}
